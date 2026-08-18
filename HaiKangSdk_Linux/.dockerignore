@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+output/
+.git/
+.vscode/
+MvImport/
+mvs_config.json
+*.jpg
+*.jpeg
+*.png
+*.bmp

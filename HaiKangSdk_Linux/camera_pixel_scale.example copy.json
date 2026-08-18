@@ -1,0 +1,19 @@
+{
+  "_comment": "示例：按相机 IP 标定像素→厘米比例尺，可用 calibrate_pixel_scale.py 点选生成。top_view=true 为俯视相机（按顶面内边缘正方形 32x32cm 标定），false 为侧视相机（按侧面矩形 宽33cm x 高16cm 标定）。cm_per_px 为各向同性简写，也可分轴填 cm_per_px_x / cm_per_px_y。只填 top_view 不填比例尺时，该 IP 比例尺走检测框动态估算，视角仍按 top_view 处理。",
+  "192.168.2.101": {
+    "cm_per_px": 0.05,
+    "top_view": false
+  },
+  "192.168.2.102": {
+    "cm_per_px_x": 0.048,
+    "cm_per_px_y": 0.05,
+    "top_view": false
+  },
+  "192.168.2.103": {
+    "cm_per_px": 0.055,
+    "top_view": true
+  },
+  "192.168.2.104": {
+    "top_view": false
+  }
+}

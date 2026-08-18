@@ -1,0 +1,1 @@
+python capture_multi.py --all --grab-parallel 2 --open-delay 0.005 --count 10 --exposure 60000

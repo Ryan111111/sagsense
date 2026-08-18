@@ -1,0 +1,68 @@
+# SagSense Nginx 配置（由 start.sh 根据模板生成 runtime 版本）
+# 占位符: @ROOT_DIR@ @HOST@ @PORT@ @API_PORT@
+
+worker_processes auto;
+error_log @ROOT_DIR@/logs/nginx-error.log warn;
+pid @ROOT_DIR@/logs/nginx.pid;
+
+events {
+    worker_connections 2048;
+}
+
+http {
+    include @ROOT_DIR@/deploy/mime.types;
+    default_type  application/octet-stream;
+
+    sendfile        on;
+    tcp_nopush      on;
+    tcp_nodelay     on;
+    keepalive_timeout 65;
+
+    access_log @ROOT_DIR@/logs/nginx-access.log;
+
+    server {
+        listen @PORT@;
+        server_name _;
+
+        root @ROOT_DIR@/sageye-front/dist;
+        index index.html;
+
+        client_max_body_size 32m;
+
+        # 检测图片直出：captures/ 优先，data/ 兜底（支持日期子目录）
+        location ~ ^/api/images/(?<filepath>.+\.(?i:jpe?g|png|webp|gif|bmp))$ {
+            root @ROOT_DIR@;
+            try_files /captures/$filepath /data/$filepath @api_images_fallback;
+
+            expires 1y;
+            add_header Cache-Control "public, immutable";
+            access_log off;
+        }
+
+        location @api_images_fallback {
+            proxy_pass http://127.0.0.1:@API_PORT@;
+            proxy_http_version 1.1;
+            proxy_set_header Host $host;
+            proxy_set_header X-Real-IP $remote_addr;
+            proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+            proxy_set_header X-Forwarded-Proto $scheme;
+        }
+
+        # 其余 REST API 反代至 FastAPI（仅本机）
+        location /api/ {
+            proxy_pass http://127.0.0.1:@API_PORT@;
+            proxy_http_version 1.1;
+            proxy_set_header Host $host;
+            proxy_set_header X-Real-IP $remote_addr;
+            proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+            proxy_set_header X-Forwarded-Proto $scheme;
+            proxy_read_timeout 120s;
+            proxy_connect_timeout 10s;
+        }
+
+        # SPA 静态资源
+        location / {
+            try_files $uri $uri/ /index.html;
+        }
+    }
+}

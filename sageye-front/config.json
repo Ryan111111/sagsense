@@ -1,0 +1,46 @@
+{
+  "routes": [
+    {
+      "path": "/",
+      "src": "src/pages/Overview.tsx"
+    },
+    {
+      "path": "/history",
+      "src": "src/pages/DetectionHistory.tsx"
+    },
+    {
+      "path": "/settings",
+      "src": "src/pages/ParameterSettings.tsx"
+    }
+  ],
+  "components": [
+    {
+      "name": "Layout",
+      "src": "src/components/Layout.tsx"
+    },
+    {
+      "name": "DetectionCard",
+      "src": "src/components/DetectionCard.tsx"
+    },
+    {
+      "name": "StatusBar",
+      "src": "src/components/StatusBar.tsx"
+    },
+    {
+      "name": "FilterBar",
+      "src": "src/components/FilterBar.tsx"
+    },
+    {
+      "name": "HistoryTable",
+      "src": "src/components/HistoryTable.tsx"
+    },
+    {
+      "name": "ImageGrid",
+      "src": "src/components/ImageGrid.tsx"
+    },
+    {
+      "name": "ParameterForm",
+      "src": "src/components/ParameterForm.tsx"
+    }
+  ]
+}

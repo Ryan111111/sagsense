@@ -1,0 +1,5 @@
+# HaiKang (Hikrobot) industrial camera SDK project
+# Python >= 3.8 recommended
+
+numpy>=1.24.0
+opencv-python>=4.8.0

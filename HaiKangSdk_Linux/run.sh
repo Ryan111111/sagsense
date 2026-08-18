@@ -1,0 +1,1 @@
+python capture_multi.py --all --open-delay 0.005 --count 1 --exposure 60000

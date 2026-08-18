@@ -1,0 +1,25 @@
+services:
+  haikang_sagsense_server:
+    image: sagsense_trt10.7_py3.12_cuda12.6:1.1.0
+    container_name: haikang_sagsense_server
+    volumes:
+      - .:/app
+      - ./output:/app/output
+      - /opt/MVS:/opt/MVS:ro
+      - ~/home/workspace:/workspace
+    network_mode: host
+    environment:
+      MVS_MVIMPORT_PATH: ${MVS_MVIMPORT_PATH:-/opt/MVS/Samples/64/Python/MvImport}
+      MVCAM_COMMON_RUNENV: ${MVCAM_COMMON_RUNENV:-/opt/MVS/lib}
+      LD_LIBRARY_PATH: ${LD_LIBRARY_PATH:-/opt/MVS/lib/64}
+    working_dir: /workspace
+    stdin_open: true
+    tty: true
+    command: ["sleep", "infinity"]
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: all
+              capabilities: [gpu]

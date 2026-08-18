@@ -1,0 +1,24 @@
+2026/07/04 06:11:32 [warn] 80729#80729: duplicate extension "js", content type: "application/javascript", previous content type: "text/javascript" in /data/server/SagSense/deploy/mime.types:5
+nginx: the configuration file /data/server/SagSense/deploy/nginx.runtime.conf syntax is ok
+nginx: configuration file /data/server/SagSense/deploy/nginx.runtime.conf test is successful
+2026/07/04 06:13:26 [warn] 82179#82179: duplicate extension "js", content type: "application/javascript", previous content type: "text/javascript" in /data/server/SagSense/deploy/mime.types:5
+nginx: the configuration file /data/server/SagSense/deploy/nginx.runtime.conf syntax is ok
+nginx: configuration file /data/server/SagSense/deploy/nginx.runtime.conf test is successful
+2026/07/04 06:20:29 [warn] 86338#86338: duplicate extension "js", content type: "application/javascript", previous content type: "text/javascript" in /data/server/SagSense/deploy/mime.types:5
+nginx: the configuration file /data/server/SagSense/deploy/nginx.runtime.conf syntax is ok
+nginx: configuration file /data/server/SagSense/deploy/nginx.runtime.conf test is successful
+2026/07/04 06:23:17 [warn] 88333#88333: duplicate extension "js", content type: "application/javascript", previous content type: "text/javascript" in /data/server/SagSense/deploy/mime.types:5
+nginx: the configuration file /data/server/SagSense/deploy/nginx.runtime.conf syntax is ok
+nginx: configuration file /data/server/SagSense/deploy/nginx.runtime.conf test is successful
+2026/07/04 06:26:28 [warn] 90585#90585: duplicate extension "js", content type: "application/javascript", previous content type: "text/javascript" in /data/server/SagSense/deploy/mime.types:5
+nginx: the configuration file /data/server/SagSense/deploy/nginx.runtime.conf syntax is ok
+nginx: configuration file /data/server/SagSense/deploy/nginx.runtime.conf test is successful
+2026/07/06 01:58:47 [warn] 245133#245133: duplicate extension "js", content type: "application/javascript", previous content type: "text/javascript" in /data/server/SagSense/deploy/mime.types:5
+nginx: the configuration file /data/server/SagSense/deploy/nginx.runtime.conf syntax is ok
+nginx: configuration file /data/server/SagSense/deploy/nginx.runtime.conf test is successful
+2026/07/09 09:22:33 [warn] 22520#22520: duplicate extension "js", content type: "application/javascript", previous content type: "text/javascript" in /data/server/push/sagsense/deploy/mime.types:5
+nginx: the configuration file /data/server/push/sagsense/deploy/nginx.runtime.conf syntax is ok
+nginx: configuration file /data/server/push/sagsense/deploy/nginx.runtime.conf test is successful
+2026/07/09 09:24:48 [warn] 24007#24007: duplicate extension "js", content type: "application/javascript", previous content type: "text/javascript" in /data/server/push/sagsense/deploy/mime.types:5
+nginx: the configuration file /data/server/push/sagsense/deploy/nginx.runtime.conf syntax is ok
+nginx: configuration file /data/server/push/sagsense/deploy/nginx.runtime.conf test is successful

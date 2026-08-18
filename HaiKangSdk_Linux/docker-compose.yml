@@ -1,0 +1,17 @@
+services:
+  haikang:
+    build: .
+    container_name: haikang-sdk
+    network_mode: host
+    volumes:
+      - .:/app
+      - ./output:/app/output
+      - /opt/MVS:/opt/MVS:ro
+    environment:
+      MVS_MVIMPORT_PATH: ${MVS_MVIMPORT_PATH:-/opt/MVS/Samples/64/Python/MvImport}
+      MVCAM_COMMON_RUNENV: ${MVCAM_COMMON_RUNENV:-/opt/MVS/lib}
+      LD_LIBRARY_PATH: ${LD_LIBRARY_PATH:-/opt/MVS/lib/64}
+    working_dir: /app
+    stdin_open: true
+    tty: true
+    command: ["sleep", "infinity"]

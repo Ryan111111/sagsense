@@ -1,0 +1,92 @@
+/* Light theme — supOS-inspired blue palette (default) */
+:root {
+  --app-background: #eef3fb;
+  --app-surface: #ffffff;
+  --app-surface-elevated: #ffffff;
+  --app-surface-muted: #f5f8fd;
+  --app-surface-subtle: #e8effa;
+  --app-foreground: #0f172a;
+  --app-muted-foreground: #4a5d78;
+  --app-label-foreground: #243147;
+  --app-border: #d4e2f4;
+  --app-border-subtle: #e2eaf5;
+  --app-primary: #0066ff;
+  --app-primary-hover: #0052cc;
+  --app-primary-foreground: #ffffff;
+  --app-accent: #0066ff;
+  --app-accent-muted: #e8f1ff;
+  --app-accent-foreground: #0052cc;
+  --app-nav-active-bg: rgba(0, 102, 255, 0.1);
+  --app-nav-active-text: #0066ff;
+  --app-input-bg: #f8fafd;
+  --app-header-bg: #ffffff;
+  --app-sidebar-bg: #ffffff;
+  --app-shadow: rgba(0, 40, 120, 0.08);
+  --app-scrollbar: #c5d5ea;
+  --app-scrollbar-hover: #94a8c4;
+  --app-overlay: rgba(15, 23, 42, 0.5);
+  --app-clock-bg: #e8f1ff;
+  --app-clock-text: #0066ff;
+
+  --background: var(--app-background);
+  --foreground: var(--app-foreground);
+  --card: var(--app-surface);
+  --card-foreground: var(--app-foreground);
+  --popover: var(--app-surface);
+  --popover-foreground: var(--app-foreground);
+  --primary: var(--app-primary);
+  --primary-foreground: var(--app-primary-foreground);
+  --secondary: #f0f5fc;
+  --secondary-foreground: var(--app-foreground);
+  --muted: #f0f5fc;
+  --muted-foreground: var(--app-muted-foreground);
+  --accent: var(--app-accent-muted);
+  --accent-foreground: var(--app-accent-foreground);
+  --border: var(--app-border);
+  --input: var(--app-border);
+  --ring: var(--app-primary);
+  --radius: 0.5rem;
+}
+
+/* Dark theme */
+.dark {
+  --app-background: #0f172a;
+  --app-surface: #1e293b;
+  --app-surface-elevated: #1e293b;
+  --app-surface-muted: rgba(30, 41, 59, 0.8);
+  --app-surface-subtle: rgba(15, 23, 42, 0.5);
+  --app-foreground: #f8fafc;
+  --app-muted-foreground: #b8c5d6;
+  --app-label-foreground: #e2e8f0;
+  --app-border: rgba(51, 65, 85, 0.5);
+  --app-border-subtle: rgba(51, 65, 85, 0.3);
+  --app-primary: #2563eb;
+  --app-primary-hover: #3b82f6;
+  --app-primary-foreground: #ffffff;
+  --app-accent: #22d3ee;
+  --app-accent-muted: rgba(34, 211, 238, 0.1);
+  --app-accent-foreground: #22d3ee;
+  --app-nav-active-bg: rgba(8, 145, 178, 0.2);
+  --app-nav-active-text: #22d3ee;
+  --app-input-bg: #0f172a;
+  --app-header-bg: #1e293b;
+  --app-sidebar-bg: #1e293b;
+  --app-shadow: rgba(0, 0, 0, 0.3);
+  --app-scrollbar: #334155;
+  --app-scrollbar-hover: #475569;
+  --app-overlay: rgba(0, 0, 0, 0.8);
+  --app-clock-bg: rgba(51, 65, 85, 0.5);
+  --app-clock-text: #67e8f9;
+
+  --background: var(--app-background);
+  --foreground: var(--app-foreground);
+  --card: var(--app-surface);
+  --card-foreground: var(--app-foreground);
+  --secondary: #1e293b;
+  --muted: #1e293b;
+  --accent: var(--app-accent-muted);
+  --accent-foreground: var(--app-accent-foreground);
+  --border: var(--app-border);
+  --input: var(--app-border);
+  --ring: var(--app-primary);
+}

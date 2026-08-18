@@ -1,0 +1,11 @@
+{
+  "mvimport_path": "D:/software/MVS/Development/Samples/Python/MvImport",
+  "runtime_root": "D:/software/MVS",
+  "camera_ip": "",
+  "net_export_ip": "",
+  "enum_timeout_ms": "1000",
+  "gige_packet_delay": "3000",
+  "gige_stagger_delay": "1500",
+  "gige_image_node_num": "5",
+  "gige_warmup_frames": "0"
+}

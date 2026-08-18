@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+output/
+MvImport/
+mvs_config.json
+*.jpg
+*.jpeg
+*.png
+*.bmp

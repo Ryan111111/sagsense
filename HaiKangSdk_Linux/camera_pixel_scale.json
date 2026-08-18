@@ -1,0 +1,23 @@
+{
+  "_comment": "按相机 IP 标定，可用 calibrate_pixel_scale.py 脚本点选生成。top_view=true 表示俯视相机（按钵体顶面内边缘正方形 32x32cm 标定）；top_view=false 表示侧视相机（按钵体侧面矩形 宽33cm x 高16cm 标定）。未配置比例尺的 IP 会用当轮 classA/classB 检测框动态估算（检测框对应外沿，俯视按 33x33cm、侧视按 33x16cm），是否俯视同样由 top_view 决定。",
+  "192.168.2.101": {
+    "cm_per_px": 0.009014,
+    "top_view": false
+  },
+  "192.168.2.102": {
+    "cm_per_px": 0.009111,
+    "top_view": false
+  },
+  "192.168.2.103": {
+    "cm_per_px": 0.014816,
+    "top_view": true
+  },
+  "192.168.2.104": {
+    "cm_per_px": 0.009585,
+    "top_view": false
+  },
+  "192.168.2.105": {
+    "cm_per_px": 0.00924,
+    "top_view": false
+  }
+}
